@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Designing with an Ethical UX Lens | Aashish Rai</title>
+    <meta name="description" content="A research-led Product Design investigation by Aashish Rai into trust and user autonomy, applied to subscription cancellation through wireframes, decisions and peer critique." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body class="content-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="logo" href="index.html#hero">Aashish&reg;</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="assets/Aashish-Rai-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">Resume</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main-content" class="case-page editorial-study ethical-study" tabindex="-1" aria-labelledby="page-title">
+      <header class="case-hero">
+        <div class="case-container">
+          <a class="back-link" href="index.html#work">&larr; All Projects</a>
+          <p class="case-kicker">Research-led Product Design</p>
+          <h1 id="page-title">Designing with an Ethical UX Lens</h1>
+          <p class="case-lede">Exploring how manipulative interfaces affect trust, autonomy and decision-making, then turning that research into a more transparent subscription-cancellation experience.</p>
+          <dl class="case-meta-row ethical-meta" aria-label="Project snapshot">
+            <div>
+              <dt>Role</dt>
+              <dd>Independent researcher + Product Designer</dd>
+            </div>
+            <div>
+              <dt>Context</dt>
+              <dd>Master of Digital Media research / applied design work</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Research synthesis + low-fidelity exercise; peer critique documented, usability unvalidated</dd>
+            </div>
+          </dl>
+        </div>
+      </header>
+
+      <nav class="case-section-nav" aria-label="Ethical UX case study sections">
+        <div class="case-container case-section-nav-inner">
+          <a href="#snapshot">Snapshot</a>
+          <a href="#question">Question</a>
+          <a href="#literature">Research</a>
+          <a href="#study">Study</a>
+          <a href="#findings">Findings</a>
+          <a href="#principles">Principles</a>
+          <a href="#application">Challenge</a>
+          <a href="#decision">Decision</a>
+          <a href="#critique">Critique</a>
+          <a href="#limitations">Limitations</a>
+          <a href="#next-tests">Next Steps</a>
+          <a href="#reflection">Reflection</a>
+        </div>
+      </nav>
+
+      <div class="case-container">
+        <section id="snapshot" class="case-section" aria-labelledby="snapshot-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">01 / Project snapshot</p>
+            <h2 id="snapshot-heading">An ethical question, a product decision.</h2>
+          </div>
+          <div class="glance-grid">
+            <article class="glance-card">
+              <h3>The question</h3>
+              <p>When does persuasive product design become manipulation, and what would a transparent alternative look like?</p>
+            </article>
+            <article class="glance-card">
+              <h3>Methods used</h3>
+              <p>Literature review, exploratory online survey, qualitative theme synthesis, whiteboard / cancellation-flow exercise, and peer critique.</p>
+            </article>
+            <article class="glance-card">
+              <h3>The central decision</h3>
+              <p>Allow a fair retention opportunity without making it a condition of cancellation.</p>
+            </article>
+            <article class="glance-card">
+              <h3>The outcome boundary</h3>
+              <p>A research synthesis and low-fidelity exercise, not a shipped product. Neither usability nor retention effects have been measured.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="question" class="case-section" aria-labelledby="question-heading">
+          <div class="split-section">
+            <div class="case-section-heading">
+              <p class="case-chapter">02 / The question</p>
+              <h2 id="question-heading">When does persuasion cross into manipulation?</h2>
+            </div>
+            <div class="case-prose">
+              <p>A completed action is not necessarily an informed choice. I wanted to examine interfaces that create pressure, hide important conditions or make leaving harder than joining.</p>
+              <p>My focus was the tension between a business wanting a conversion or retained subscription and a person wanting to understand their options. The question became not just whether an interface works, but whose goal it makes easier.</p>
+            </div>
+          </div>
+          <ol class="ethical-research-path" role="list" aria-label="Research translated into design">
+            <li><span>Secondary research</span><strong>Understand the patterns</strong></li>
+            <li><span>Primary study</span><strong>Explore reported experience</strong></li>
+            <li><span>Synthesis</span><strong>Set design principles</strong></li>
+            <li><span>Applied response</span><strong>Make cancellation a real choice</strong></li>
+          </ol>
+        </section>
+
+        <section id="literature" class="case-section" aria-labelledby="literature-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">03 / Learning from published research</p>
+            <h2 id="literature-heading">Look beyond the individual interface.</h2>
+            <p>I began with literature on deceptive design. It gave me a vocabulary for pressure, hidden information, and obstruction before I explored people's reported experiences.</p>
+          </div>
+          <div class="ethical-research-statement">
+            <p class="ethical-source-label">External research &middot; Mathur et al., 2019</p>
+            <p>Mathur and colleagues identified <strong>1,818 dark-pattern instances</strong> across approximately <strong>53,000 product pages</strong> from approximately <strong>11,000 shopping websites</strong>.</p>
+            <a class="case-source-link ethical-reference-link" href="https://economics.princeton.edu/working-papers/dark-patterns-at-scale-findings-from-a-crawl-of-11k-shopping-websites/" target="_blank" rel="noopener noreferrer" aria-label="Read Princeton's record of Mathur and colleagues' study (opens in a new tab)">Read the study record &nearr;</a>
+          </div>
+          <p class="case-evidence-note"><strong>What I took from it:</strong> Treat deceptive patterns as a design problem worth examining, not proof that most websites use them. This was the authors' crawl, not my research dataset, and it does not establish current prevalence.</p>
+        </section>
+
+        <section id="study" class="case-section" aria-labelledby="study-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">04 / Primary study</p>
+            <h2 id="study-heading">Explore experience, not population prevalence.</h2>
+            <p>I used an exploratory online questionnaire to ask how people experienced pressure, misleading design, trust and control in digital products.</p>
+          </div>
+          <dl class="ethical-goals">
+            <div><dt>Closed questions</dt><dd>Reported experiences, effects on decisions, and priorities for ethical UX. Multi-select answers can overlap.</dd></div>
+            <div><dt>Open-ended question</dt><dd>Descriptions of moments that felt pressured, confusing or misleading. Themes are synthesised, not verbatim quotations.</dd></div>
+            <div><dt>Evidence boundary</dt><dd>Self-reported experience informs design questions. It does not measure behaviour in the cancellation exercise.</dd></div>
+          </dl>
+          <p class="case-evidence-note"><strong>Data status &middot; validation pending:</strong> The current response source has been checked against the aggregate charts, but participant eligibility and test/self-submission exclusions are not confirmed. Counts, percentages, rankings and demographic claims are withheld until the valid analysis sample is established.</p>
+          <div class="case-prose ethical-study-note">
+            <p>The questionnaire also contained two similar countdown labels, and the ethical-priority question allowed some responses beyond its stated choice limit. I have not merged categories or excluded records to make the findings look cleaner.</p>
+            <p>Raw participant records remain private. The findings below are qualitative signals from the documented synthesis, checked against the supplied response material, not estimates of how all users behave.</p>
+          </div>
+        </section>
+
+        <section id="findings" class="case-section" aria-labelledby="findings-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">05 / Key findings</p>
+            <h2 id="findings-heading">What the evidence changed in the design</h2>
+            <p>Four signals guided the exercise. Each separates what was reported from what I inferred and chose to explore.</p>
+          </div>
+          <div class="ethical-theme-list">
+            <article class="ethical-theme">
+              <p class="ethical-source-label">Reported experience &middot; survey synthesis</p>
+              <h3>Pressure competed with deliberate choice.</h3>
+              <dl class="ethical-evidence-chain">
+                <div><dt>Finding</dt><dd>The synthesis described urgency, interruption, and pressure to make a decision.</dd></div>
+                <div><dt>Meaning</dt><dd>I interpreted this as a risk to deliberate, informed choice.</dd></div>
+                <div><dt>Design implication</dt><dd>A retention offer should not introduce urgency or guilt.</dd></div>
+              </dl>
+            </article>
+            <article class="ethical-theme">
+              <p class="ethical-source-label">Synthesised concern &middot; open-ended material</p>
+              <h3>Important conditions arrived too late.</h3>
+              <dl class="ethical-evidence-chain">
+                <div><dt>Finding</dt><dd>The summary recorded confusion about unclear information, fees, and conditions disclosed late.</dd></div>
+                <div><dt>Meaning</dt><dd>A clear button alone is insufficient if its consequences remain unclear.</dd></div>
+                <div><dt>Design implication</dt><dd>Explain access and future charges at the cancellation decision and outcome.</dd></div>
+              </dl>
+            </article>
+            <article class="ethical-theme">
+              <p class="ethical-source-label">Synthesised concern &middot; open-ended material</p>
+              <h3>Cancellation friction put trust at risk.</h3>
+              <dl class="ethical-evidence-chain">
+                <div><dt>Finding</dt><dd>The material described cancellation difficulty; loss of trust also appeared in reported effects.</dd></div>
+                <div><dt>Meaning</dt><dd>I treated exit friction as a trust risk, not proof of a causal relationship in this study.</dd></div>
+                <div><dt>Design implication</dt><dd>Keep cancellation visible and feedback skippable.</dd></div>
+              </dl>
+            </article>
+            <article class="ethical-theme">
+              <p class="ethical-source-label">Stated priorities &middot; closed-question responses</p>
+              <h3>Transparency needed practical control.</h3>
+              <dl class="ethical-evidence-chain">
+                <div><dt>Finding</dt><dd>Responses included transparency, clear pricing, user control and easy opt-out as valued qualities.</dd></div>
+                <div><dt>Meaning</dt><dd>For this exercise, reassuring language alone would not be enough.</dd></div>
+                <div><dt>Design implication</dt><dd>Make the exit visible, explain billing consequences and keep alternatives optional.</dd></div>
+              </dl>
+            </article>
+          </div>
+        </section>
+
+        <section id="principles" class="case-section" aria-labelledby="principles-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">06 / Synthesised design principles</p>
+            <h2 id="principles-heading">Turn the research into constraints.</h2>
+            <p>These principles combine the literature and exploratory themes. They guide this design response; they are not universal laws or tested outcomes.</p>
+          </div>
+          <ol class="ethical-principles" role="list">
+            <li><span>01</span><div><h3>Transparency</h3><p>Make important options and consequences visible before commitment.</p></div></li>
+            <li><span>02</span><div><h3>User control</h3><p>Keep the intended action available. People should be able to exit or reverse a choice.</p></div></li>
+            <li><span>03</span><div><h3>Clear pricing and conditions</h3><p>Explain access and future charges, rather than postponing important terms.</p></div></li>
+            <li><span>04</span><div><h3>Easy opt-out</h3><p>Make cancellation discoverable and understandable; do not require feedback or a retention offer.</p></div></li>
+          </ol>
+        </section>
+
+        <section id="application" class="case-section" aria-labelledby="application-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">07 / Applied product challenge</p>
+            <h2 id="application-heading">Retention can be an offer. It cannot become a gate.</h2>
+            <p>I applied the criteria in a whiteboard cancellation challenge. I assumed the person was signed in with an active plan and wanted to cancel, not explore new products.</p>
+          </div>
+          <dl class="ethical-goals">
+            <div><dt>User goal</dt><dd>Cancel clearly and confidently.</dd></div>
+            <div><dt>Business opportunity &middot; assumed</dt><dd>A fair chance to retain a subscriber, not a verified client requirement.</dd></div>
+            <div><dt>Ethical constraint</dt><dd>Retention must not obstruct cancellation. Pause and feedback remain optional.</dd></div>
+          </dl>
+          <figure class="case-figure wide-figure case-artefact ethical-flow-artefact">
+            <a class="case-evidence-link" href="assets/images/ethical-ux/cancellation-flow.jpg" target="_blank" rel="noopener noreferrer" aria-label="Inspect the original handwritten flow and prioritisation (opens in a new tab)">
+              <img src="assets/images/ethical-ux/cancellation-flow.jpg" width="1536" height="1108" loading="lazy" alt="Handwritten map from account settings to subscription details, cancellation, confirmation, and outcome, with notes prioritising a reason step, optional pause offer, and confirmation." />
+            </a>
+            <figcaption>The original map turns the ethical question into a task. The notes describe a short cancellation direction; the wireframes include entry and outcome screens too. I am not treating a step count as evidence of usability.</figcaption>
+          </figure>
+          <figure class="case-figure wide-figure case-artefact">
+            <a class="case-evidence-link" href="assets/images/ethical-ux/cancellation-wireframes.jpg" target="_blank" rel="noopener noreferrer" aria-label="Inspect the original cancellation wireframes (opens in a new tab)">
+              <img src="assets/images/ethical-ux/cancellation-wireframes.jpg" width="1643" height="1140" loading="lazy" alt="Original five-screen sketch: entry, subscription settings with Cancel Subscription, feedback with Skip, a Before you go review with pause and Confirm Cancellation, then a cancelled state with access and charge details." />
+            </a>
+            <figcaption>The original sketch keeps Cancel Subscription visible, includes Skip on feedback, and offers pause beside Confirm Cancellation. The loss-focused review copy is still open to challenge; this is not a validated or dark-pattern-free flow. Prices and dates are illustrative.</figcaption>
+          </figure>
+          <figure class="ethical-flow" aria-labelledby="flow-label">
+            <h3 id="flow-label">The intended cancellation path</h3>
+            <ol class="ethical-flow-steps" role="list">
+              <li><span class="ethical-step-label">Entry</span><strong>Open settings</strong><p>The exercise starts with a signed-in subscriber.</p></li>
+              <li><span class="ethical-step-label">Settings</span><strong>Visible cancel action</strong><p>No hidden exit path.</p></li>
+              <li><span class="ethical-step-label">Feedback</span><strong>Reason or Skip</strong><p>Feedback is not a condition of leaving.</p></li>
+              <li><span class="ethical-step-label">Final review</span><strong>Confirm cancellation</strong><p>Explain consequences; offer pause only as an alternative.</p></li>
+              <li><span class="ethical-step-label">Outcome</span><strong>Cancellation confirmed</strong><p>State when access ends and whether charges stop.</p></li>
+            </ol>
+            <figcaption>Readable restatement of the exercise, with proposed guardrails. Pause branches from the final review before cancellation is completed; it is not another mandatory step. This is not a tested new version.</figcaption>
+          </figure>
+        </section>
+
+        <section id="decision" class="case-section" aria-labelledby="decision-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">08 / Product decision</p>
+            <h2 id="decision-heading">Offer retention without withholding the exit.</h2>
+            <p>Cancellation difficulty in the evidence made autonomy the priority. The sketch allows pause at final review while keeping Confirm Cancellation available.</p>
+          </div>
+          <p class="ethical-decision-statement">A retention opportunity is acceptable only while leaving remains a clear, informed choice.</p>
+          <p class="case-evidence-note"><strong>Decision record:</strong> The choices below are visible in my sketch. Alternatives and trade-offs are my retrospective assessment, not archived evidence of options tested or rejected.</p>
+          <article class="case-decision-row">
+            <p class="case-decision-number">01 / Visibility</p>
+            <div>
+              <h3>Make the exit as findable as the plan.</h3>
+              <dl class="case-decision-details">
+                <div><dt>Evidence</dt><dd>Cancellation difficulty was a survey theme. My settings sketch places Cancel Subscription beside plan information.</dd></div>
+                <div><dt>Choice</dt><dd>A direct cancel action in subscription settings.</dd></div>
+                <div><dt>Alternative to evaluate</dt><dd>A nested account-management route, which risks extra discovery work.</dd></div>
+                <div><dt>Trade-off</dt><dd>The design does not use discovery friction as a retention mechanism. Any business effect remains unmeasured.</dd></div>
+                <div><dt>Intended consequence</dt><dd>Support the person's task rather than make them search.</dd></div>
+                <div><dt>Still to validate</dt><dd>Whether people can find and understand the action without help.</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="case-decision-row">
+            <p class="case-decision-number">02 / Feedback</p>
+            <div>
+              <h3>Learn why someone leaves without demanding an answer.</h3>
+              <dl class="case-decision-details">
+                <div><dt>Evidence</dt><dd>The research lens favoured user control; the wireframe includes a Skip action above reason selection.</dd></div>
+                <div><dt>Choice</dt><dd>Keep feedback skippable rather than mandatory.</dd></div>
+                <div><dt>Alternative to evaluate</dt><dd>Collect feedback after cancellation, or omit the reason screen entirely.</dd></div>
+                <div><dt>Trade-off</dt><dd>Optional feedback may provide less information for the business.</dd></div>
+                <div><dt>Intended consequence</dt><dd>Keep research participation separate from permission to leave.</dd></div>
+                <div><dt>Still to validate</dt><dd>Whether even a skippable reason screen adds unnecessary friction.</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="case-decision-row">
+            <p class="case-decision-number">03 / Retention</p>
+            <div>
+              <h3>Keep pause secondary to the requested action.</h3>
+              <dl class="case-decision-details">
+                <div><dt>Evidence</dt><dd>The exercise allows an optional retention moment. Peer critique also called for pause to remain visually secondary.</dd></div>
+                <div><dt>Choice</dt><dd>Offer pause at the final review while retaining Confirm Cancellation.</dd></div>
+                <div><dt>Alternative to evaluate</dt><dd>A cancellation-only review with no retention offer.</dd></div>
+                <div><dt>Trade-off</dt><dd>A transparent exit may forgo retention gained through obstruction. Even an optional offer adds complexity and risks pressure; neither retention nor trust effects were tested.</dd></div>
+                <div><dt>Intended consequence</dt><dd>Preserve an honest alternative without blocking the user's goal.</dd></div>
+                <div><dt>Still to validate</dt><dd>Whether pause feels genuinely optional and cancellation remains the obvious next action.</dd></div>
+              </dl>
+            </div>
+          </article>
+        </section>
+
+        <section id="critique" class="case-section" aria-labelledby="critique-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">09 / Peer critique</p>
+            <h2 id="critique-heading">A promising sketch still needs challenge.</h2>
+            <p>My notes record peer critique, not participant usability testing. The comments below are paraphrased, not verbatim user quotes.</p>
+          </div>
+          <div class="ethical-critique-list">
+            <article><h3>The path appeared clear</h3><p><strong>Peer observation:</strong> The cancellation path felt easy to follow.</p><p><strong>What I questioned:</strong> Apparent clarity is not independent task completion.</p><p><strong>Next test:</strong> Can a person complete it and explain the result without help?</p></article>
+            <article><h3>Pause needed a quieter role</h3><p><strong>Peer observation:</strong> Pause could be useful, but should remain visually secondary to cancellation.</p><p><strong>What I questioned:</strong> An optional label cannot compensate for dominant hierarchy.</p><p><strong>Proposed change:</strong> Review neutral wording and action hierarchy before testing optionality.</p></article>
+            <article><h3>The outcome explained consequences</h3><p><strong>Peer observation:</strong> Access-end and future-charge information made the confirmation reassuring.</p><p><strong>What I questioned:</strong> Noticing information is not necessarily understanding it.</p><p><strong>Next test:</strong> Ask people to explain when access and charges end.</p></article>
+          </div>
+          <div class="ethical-reconsideration case-prose">
+            <h3>What I would change in my own sketch</h3>
+            <p>The original review leads with <em>What you'll lose</em>. Looking at it again, that loss-focused framing could conflict with the autonomy I wanted to support. I would replace it with a neutral explanation of access and billing, and review whether the reason screen belongs before cancellation at all.</p>
+            <p>This is a proposed refinement, not a completed iteration or evidence that the original flow was free from dark patterns.</p>
+          </div>
+        </section>
+
+        <section id="limitations" class="case-section" aria-labelledby="limitations-heading">
+          <div class="split-section">
+            <div class="case-section-heading">
+              <p class="case-chapter">10 / What was not validated</p>
+              <h2 id="limitations-heading">A direction to test, not a result to celebrate.</h2>
+            </div>
+            <div class="case-prose">
+              <ul class="ethical-limit-list">
+                <li><strong>Sample:</strong> final valid N, test/self exclusions and recruitment are unresolved. The findings are exploratory, not representative population evidence.</li>
+                <li><strong>Self-report:</strong> the survey does not establish prevalence, causality or observed behaviour in this flow.</li>
+                <li><strong>Validation:</strong> peer critique is not usability testing. No representative sample has tested the cancellation exercise.</li>
+                <li><strong>Product reality:</strong> real billing rules, refunds, account recovery, accessibility evaluation and implementation constraints are not yet covered.</li>
+                <li><strong>Outcome:</strong> no production behaviour, trust change, churn or retention effect was measured.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="next-tests" class="case-section" aria-labelledby="next-tests-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">11 / Next steps</p>
+            <h2 id="next-tests-heading">Test the choice, not just completion.</h2>
+            <p>These are planned questions. I have not run the tests or measured a change in trust or retention.</p>
+          </div>
+          <ol class="ethical-test-list">
+            <li><strong>Findability and comprehension</strong><span>Can people locate cancellation immediately, complete it without help, and explain when access and charges end?</span></li>
+            <li><strong>Genuine optionality</strong><span>Does pause feel like a choice, or a barrier they must work around?</span></li>
+            <li><strong>Feedback friction</strong><span>Compare skippable feedback before cancellation with feedback after completion.</span></li>
+            <li><strong>A final, clear outcome</strong><span>Does the confirmation feel final, with no ambiguity about subscription status?</span></li>
+            <li><strong>Broader evidence</strong><span>Confirm the analysis sample, resolve question-quality issues and recruit a broader range of participants for future testing.</span></li>
+            <li><strong>Ethical retention variants</strong><span>Compare a neutral pause offer with a cancellation-only review, considering comprehension and perceived pressure alongside retention.</span></li>
+          </ol>
+        </section>
+
+        <section id="reflection" class="case-section" aria-labelledby="reflection-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">12 / Reflection</p>
+            <h2 id="reflection-heading">Ethics lives in the interaction structure.</h2>
+          </div>
+          <div class="case-reflections">
+            <article><h3>What changed my thinking</h3><p>An ethical intention does not make a flow ethical. My own loss-focused copy and feedback step still need scrutiny.</p></article>
+            <article><h3>What I learned</h3><p>Business opportunity and user autonomy need not be opposites, but the opportunity must remain transparent and genuinely optional.</p></article>
+            <article><h3>What I would improve</h3><p>Reconcile the research sample, refine the flow and test comprehension and perceived pressure with a broader group before claiming success.</p></article>
+          </div>
+          <aside class="ethical-references" aria-labelledby="references-heading">
+            <h3 id="references-heading">Sources and evidence</h3>
+            <p>External research is attributed separately from my survey synthesis and applied exercise.</p>
+            <ul>
+              <li><a class="case-source-link ethical-reference-link" href="https://economics.princeton.edu/working-papers/dark-patterns-at-scale-findings-from-a-crawl-of-11k-shopping-websites/" target="_blank" rel="noopener noreferrer" aria-label="Mathur and colleagues, Dark Patterns at Scale, 2019 (opens in a new tab)">Mathur et al. (2019), <cite>Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites</cite> &nearr;</a></li>
+              <li>My project documentation: literature synthesis, exploratory questionnaire, theme summary, handwritten cancellation exercise and recorded peer critique.</li>
+              <li>Current aggregate questionnaire charts and privately reviewed response material. Participant records and raw response-source links are not published.</li>
+            </ul>
+          </aside>
+        </section>
+
+        <nav class="case-section next-project-section" aria-label="Project navigation">
+          <a class="next-project-card" href="washbar.html">
+            <span>Next case study</span>
+            <strong>Wash Bar Laundromat Website Redesign</strong>
+          </a>
+          <a class="back-link" href="index.html#work">&larr; All Projects</a>
+        </nav>
+      </div>
+
+    </main>
+
+    <div class="site-footer">
+      <footer class="footer">
+        <div class="footer-profile">
+          <a class="footer-name" href="index.html#hero"><span>Aashish Rai</span></a>
+          <p>Product designer crafting clean &amp; modern designs</p>
+          <a href="mailto:aashishrai02@gmail.com">aashishrai02@gmail.com</a>
+        </div>
+        <div class="footer-links">
+          <a href="index.html#work">Portfolio</a>
+          <a href="about.html">About</a>
+          <a href="mailto:aashishrai02@gmail.com">Contact me</a>
+        </div>
+        <div class="footer-links">
+          <a href="https://linkedin.com/in/raiaashish101" target="_blank" rel="noopener noreferrer" aria-label="Aashish Rai on LinkedIn (opens in a new tab)">LinkedIn</a>
+          <a href="assets/Aashish-Rai-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">Resume</a>
+        </div>
+      </footer>
+      <p class="footer-wordmark" aria-hidden="true"><span>AASHISH RAI</span></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

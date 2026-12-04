@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Washbar Website Redesign: Design Decisions and Delivery | Aashish Rai</title>
+    <meta name="description" content="Aashish Rai's client-reviewed Washbar redesign: customer tasks, multi-location discovery, business pathways and responsive HTML/CSS/JS delivery. Live in staging; impact not yet validated." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body class="content-page">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="logo" href="index.html#hero">Aashish&reg;</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul id="primary-navigation" class="nav-links">
+          <li><a href="index.html#work">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="assets/Aashish-Rai-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">Resume</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main-content" class="case-page editorial-study washbar-study" tabindex="-1" aria-labelledby="page-title">
+      <header class="case-hero">
+        <div class="case-container">
+          <a class="back-link" href="index.html#work">&larr; All Projects</a>
+          <p class="case-kicker">Client website redesign &middot; Product Design + Front-end</p>
+          <h1 id="page-title">Washbar Laundromat Website Redesign</h1>
+          <p class="case-lede">One brand. Different customer needs. A clearer path for each.</p>
+          <p class="washbar-status">Client-reviewed website redesign &middot; Live staging build</p>
+          <a class="case-source-link case-external-link washbar-staging-link" href="https://washbarlaundromat.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="View live staging build (opens in a new tab)">View live staging build</a>
+        </div>
+      </header>
+
+      <nav class="case-section-nav" aria-label="Washbar case study sections">
+        <div class="case-container case-section-nav-inner">
+          <a href="#snapshot">Snapshot</a>
+          <a href="#challenge">Challenge</a>
+          <a href="#evidence">Evidence</a>
+          <a href="#audiences">Audiences</a>
+          <a href="#decisions">Decisions</a>
+          <a href="#iteration">Iteration</a>
+          <a href="#solution">Solution</a>
+          <a href="#delivery">Delivery</a>
+          <a href="#outcome">Outcome</a>
+          <a href="#reflection">Reflection</a>
+        </div>
+      </nav>
+
+      <div class="case-container">
+        <section id="snapshot" class="case-section" aria-labelledby="snapshot-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">01 / Snapshot</p>
+            <h2 id="snapshot-heading">A growth brief, grounded in customer tasks.</h2>
+            <p>Washbar needed its website to support everyday laundry customers, commercial relationships and franchise interest. I led the research, design and responsive build, working directly with the client.</p>
+          </div>
+          <dl class="case-meta-row washbar-meta">
+            <div><dt>Role</dt><dd>Product Designer + Front-end</dd></div>
+            <div><dt>Team</dt><dd>Designer/developer working directly with the client</dd></div>
+            <div><dt>Delivery</dt><dd>Responsive HTML, CSS and JavaScript website; Netlify staging</dd></div>
+          </dl>
+          <div class="washbar-split washbar-ownership">
+            <div>
+              <h3>Client provided</h3>
+              <p>Business goals, growth priorities, imagery, store and service information, founder story, feedback and a design reference.</p>
+            </div>
+            <div>
+              <h3>I translated those inputs into</h3>
+              <p>Research and existing-site audit, competitive analysis, problem framing, information architecture, early layouts, UX/UI, responsive implementation and staging deployment.</p>
+            </div>
+          </div>
+          <figure class="case-figure wide-figure washbar-opening-visual">
+            <a class="case-evidence-link" href="assets/images/washbar/staging-desktop.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the current desktop staging screen at full size (opens in a new tab)">
+              <img src="assets/images/washbar/staging-desktop.png" width="1440" height="980" alt="Current Washbar homepage with store discovery and phone-booked Wash and Fold as its opening actions, followed by customer task links." />
+            </a>
+            <figcaption>Current staging, captured 8 October 2026. Store discovery and Wash &amp; Fold lead the opening hierarchy. The business-proof badge is client-provided context, not a result of this redesign.</figcaption>
+          </figure>
+          <p class="case-evidence-note">Delivered to staging, not launched on the production domain. Client review is confirmed; business impact and post-launch usability are not yet validated.</p>
+        </section>
+
+        <section id="challenge" class="case-section" aria-labelledby="challenge-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">02 / Challenge</p>
+            <h2 id="challenge-heading">Growth could not come at the cost of clarity.</h2>
+            <p>The initial brief was a visual refresh. Client discovery expanded it: attract walk-in customers, strengthen Wash &amp; Fold uptake, support commercial enquiries and franchise interest, and make multiple stores easier to find.</p>
+          </div>
+          <ol class="washbar-reframing" aria-label="How the problem frame developed">
+            <li><span>Initial frame</span><strong>Modernise the website</strong></li>
+            <li><span>New context</span><strong>Different audiences and growth goals</strong></li>
+            <li><span>Design focus</span><strong>Customer tasks + business pathways</strong></li>
+          </ol>
+          <p class="washbar-question">How might the website make everyday laundry tasks easier while creating clearer paths for commercial and franchise enquiries?</p>
+          <p class="case-prose">The challenge was prioritisation: a customer looking for a nearby store should not have to work through a business-growth pitch. A prospective business customer, however, needs more context before making contact.</p>
+        </section>
+
+        <section id="evidence" class="case-section" aria-labelledby="evidence-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">03 / Evidence</p>
+            <h2 id="evidence-heading">What the review actually showed.</h2>
+            <p>Client discussions established business priorities. Reviewing the existing site and successive prototypes showed where the interface did not yet express those priorities. These are interface observations, not measured user behaviours.</p>
+          </div>
+          <figure class="case-figure wide-figure washbar-evidence-visual">
+            <a class="case-evidence-link" href="assets/images/washbar/existing-site.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the original Washbar website at full size (opens in a new tab)">
+              <img src="assets/images/washbar/existing-site.png" width="1440" height="980" loading="lazy" alt="Original Washbar website with prices and washing tips in primary navigation, a large brand graphic and branch payment buttons." />
+            </a>
+            <figcaption>Original public website, captured 8 October 2026; not my redesign. Prices, tips and payment dominate the opening, while Wash &amp; Fold is described later within pricing content.</figcaption>
+          </figure>
+          <article class="washbar-evidence-row">
+            <h3>Services needed a clearer entry point.</h3>
+            <dl class="washbar-evidence-chain">
+              <div><dt>Observation &middot; existing site</dt><dd>Prices and washing tips had top-level navigation slots. Wash &amp; Fold and commercial support were explained further down the page.</dd></div>
+              <div><dt>Why it mattered</dt><dd>The client's service-growth goals needed more than a visual update to the same hierarchy.</dd></div>
+              <div><dt>Design response</dt><dd>Give services and store discovery explicit paths; make Wash &amp; Fold visible in the opening actions.</dd></div>
+            </dl>
+          </article>
+          <article class="washbar-evidence-row">
+            <h3>I had also created a misleading action.</h3>
+            <dl class="washbar-evidence-chain">
+              <div><dt>Observation &middot; early prototype</dt><dd>My early &ldquo;Online payment&rdquo; card linked to price information, not a checkout. Its label promised a task that the destination did not complete.</dd></div>
+              <div><dt>Why it mattered</dt><dd>A clearer-looking interface could still create the wrong expectation.</dd></div>
+              <div><dt>Design response</dt><dd>Remove the payment-labelled task. Current quick actions describe actual destinations: stores, reviews, Wash &amp; Fold and commercial laundry.</dd></div>
+            </dl>
+          </article>
+          <figure class="case-figure wide-figure washbar-task-excerpt">
+            <a class="case-evidence-link" href="assets/images/washbar/early-tasks.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the early prototype task strip at full size (opens in a new tab)">
+              <img src="assets/images/washbar/early-tasks.png" width="1440" height="156" loading="lazy" alt="Archived task strip showing an Online payment card labelled Fast checkout; its code links to the pricing section." />
+            </a>
+            <figcaption>26 June prototype. The payment label and &ldquo;Five Wash Bar sites&rdquo; copy are historical mistakes, not current capabilities or store information.</figcaption>
+          </figure>
+          <p class="case-evidence-note"><strong>Client feedback, not user research:</strong> remove public pricing, show all six stores with photographs, use real reviews and support the founder/community story. I used these requirements to revise the hierarchy; I do not treat them as usability-test findings.</p>
+        </section>
+
+        <section id="audiences" class="case-section" aria-labelledby="audiences-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">04 / Audiences</p>
+            <h2 id="audiences-heading">Shared brand. Different intent.</h2>
+            <p>The client-defined audiences need different information and next steps. The architecture separates immediate service tasks from longer-consideration business decisions.</p>
+          </div>
+          <div class="washbar-audiences">
+            <article>
+              <h3>Consumer</h3>
+              <p>Walk-in laundry, Wash &amp; Fold and store information.</p>
+              <ol class="washbar-task-path"><li>Choose a service</li><li>Find a relevant store</li><li>Get directions or call to book</li></ol>
+            </article>
+            <article>
+              <h3>Commercial</h3>
+              <p>Accommodation/hotels, Airbnb/short stays, restaurants/cafes, gyms/wellness/Pilates, healthcare/care and hair/beauty.</p>
+              <ol class="washbar-task-path"><li>Understand the service fit</li><li>Review business context</li><li>Enquire about regular support</li></ol>
+            </article>
+            <article>
+              <h3>Franchise</h3>
+              <p>Prospective partners evaluating the business and its growth direction.</p>
+              <ol class="washbar-task-path"><li>Understand the brand</li><li>Read the founder story</li><li>Start a franchise conversation</li></ol>
+            </article>
+          </div>
+          <p class="case-evidence-note">This model summarises the current design and client business context. It is not a validated journey map or a prediction of how every visitor behaves.</p>
+        </section>
+
+        <section id="decisions" class="case-section" aria-labelledby="decisions-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">05 / Decisions</p>
+            <h2 id="decisions-heading">Three choices that shaped the experience.</h2>
+            <p>Each choice connects a customer task to a client goal. Trade-offs below are my retrospective assessment; a documented rejected-option log is not available.</p>
+          </div>
+          <article class="case-decision-row">
+            <p class="case-decision-number">01</p>
+            <div>
+              <h3>Make store and service discovery core tasks.</h3>
+              <dl class="case-decision-details">
+                <div><dt>Context + evidence</dt><dd>Multi-location discovery was a client goal. Earlier location tabs kept store details inside one homepage interface.</dd></div>
+                <div><dt>Decision</dt><dd>Use image-led, area-first store cards linking to dedicated pages. Keep service and location actions available from the homepage.</dd></div>
+                <div><dt>Trade-off &middot; retrospective</dt><dd>Dedicated pages add maintenance. Addresses, hours, contacts and service information must remain consistent across entry points.</dd></div>
+                <div><dt>Design consequence</dt><dd>Each store has a shareable destination connecting discovery, visit information, directions and confirmed contact details.</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="case-decision-row">
+            <p class="case-decision-number">02</p>
+            <div>
+              <h3>Give Wash &amp; Fold a distinct path.</h3>
+              <dl class="case-decision-details">
+                <div><dt>Context + evidence</dt><dd>Wash &amp; Fold uptake was a client growth priority. The clarified process requires customers to choose a store and call ahead.</dd></div>
+                <div><dt>Decision</dt><dd>Add a prominent store-selection action and explain booking, upfront payment/drop-off, washing/drying/folding and collection.</dd></div>
+                <div><dt>Trade-off &middot; retrospective</dt><dd>This service receives more homepage space. Copy must stay specific about booking and load instead of promising a universal turnaround.</dd></div>
+                <div><dt>Design consequence</dt><dd>The interface follows the operating model rather than sending a booking customer into a general enquiry form.</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="case-decision-row">
+            <p class="case-decision-number">03</p>
+            <div>
+              <h3>Separate immediate tasks from business enquiries.</h3>
+              <dl class="case-decision-details">
+                <div><dt>Context + evidence</dt><dd>The client wanted consumer growth, commercial relationships and franchise interest. Those audiences do not need the same pitch or contact context.</dd></div>
+                <div><dt>Decision</dt><dd>Lead with customer tasks; give commercial and franchise visitors dedicated context and actions that set the relevant enquiry type.</dd></div>
+                <div><dt>Trade-off &middot; retrospective</dt><dd>Supporting several audiences makes the homepage longer. Clear navigation and task shortcuts become more important.</dd></div>
+                <div><dt>Design consequence</dt><dd>A store visit, a recurring laundry requirement and a franchise conversation have distinct entry paths, rather than one generic call to action.</dd></div>
+              </dl>
+            </div>
+          </article>
+        </section>
+
+        <section id="iteration" class="case-section" aria-labelledby="iteration-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">06 / Iteration</p>
+            <h2 id="iteration-heading">Feedback changed the hierarchy, not just the styling.</h2>
+            <p>The early coded direction foregrounded pricing and speed. Client feedback removed public pricing and expanded store, service and trust context. Later clarification replaced the broad one-hour message with store-specific booking expectations.</p>
+          </div>
+          <div class="comparison-grid">
+            <figure class="case-figure wide-figure">
+              <p class="case-figure-label">Early coded direction &middot; 26 June 2026</p>
+              <a class="case-evidence-link" href="assets/images/washbar/early-direction.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the 26 June archived direction at full size (opens in a new tab)">
+                <img src="assets/images/washbar/early-direction.png" width="1440" height="980" loading="lazy" alt="June prototype with Prices in navigation, a View prices action and a one-hour service message." />
+              </a>
+              <figcaption>Prices competed with store discovery in the opening. Historical timing and pricing wording is superseded, not current service terms.</figcaption>
+            </figure>
+            <figure class="case-figure wide-figure">
+              <p class="case-figure-label">Client-feedback revision &middot; 6 August 2026</p>
+              <a class="case-evidence-link" href="assets/images/washbar/revision-direction.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the 6 August archived revision at full size (opens in a new tab)">
+                <img src="assets/images/washbar/revision-direction.png" width="1440" height="980" loading="lazy" alt="August revision with Services and Reviews navigation and a Wash and Fold action replacing View prices; the old one-hour copy remains." />
+              </a>
+              <figcaption>Pricing navigation was removed; services, reviews and story gained visibility. The one-hour copy still needed correction in a later iteration.</figcaption>
+            </figure>
+          </div>
+          <dl class="washbar-evidence-chain washbar-iteration-summary">
+            <div><dt>Initial belief</dt><dd>A stronger visual hierarchy around price and speed could lead the redesign.</dd></div>
+            <div><dt>What changed my thinking</dt><dd>Client growth priorities and operational clarification required different paths and more accurate service expectations.</dd></div>
+            <div><dt>Current direction</dt><dd>Store discovery and phone-booked Wash &amp; Fold lead; individual store pages and contextual business enquiries complete the paths.</dd></div>
+          </dl>
+          <p class="case-evidence-note">The dates identify actual repository revisions, not project start dates or a production launch. These changes came from client input and design review, not a claimed A/B test.</p>
+        </section>
+
+        <section id="solution" class="case-section" aria-labelledby="solution-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">07 / Solution</p>
+            <h2 id="solution-heading">The current experience follows the task.</h2>
+            <p>Service explanations, store information and business pathways now work together. These are implemented design choices; their effect on customer behaviour still needs validation.</p>
+          </div>
+          <figure class="case-figure wide-figure washbar-solution-visual">
+            <a class="case-evidence-link" href="assets/images/washbar/wash-and-fold.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the Wash and Fold process at full size (opens in a new tab)">
+              <img src="assets/images/washbar/wash-and-fold.png" width="1440" height="685" loading="lazy" alt="Wash and Fold section explaining call ahead, drop off and pay upfront, wash dry and fold, and collection at the agreed time." />
+            </a>
+            <figcaption>Wash &amp; Fold explains the real booking sequence before asking customers to act. Turnaround depends on booking and load; the action leads to store selection.</figcaption>
+          </figure>
+          <figure class="case-figure wide-figure washbar-solution-visual">
+            <a class="case-evidence-link" href="assets/images/washbar/locations.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the six-store discovery section at full size (opens in a new tab)">
+              <img src="assets/images/washbar/locations.png" width="1440" height="829" loading="lazy" alt="Six image-led store cards named by area and street: North Melbourne, Flemington, West Melbourne, Fitzroy, Ascot Vale and East Windsor." />
+            </a>
+            <figcaption>All six locations are visible together. Area-first labels and client-supplied photographs lead into dedicated store pages, rather than hiding each store inside a homepage tab.</figcaption>
+          </figure>
+          <div class="comparison-grid">
+            <figure class="case-figure wide-figure">
+              <p class="case-figure-label">Commercial enquiry</p>
+              <a class="case-evidence-link" href="assets/images/washbar/commercial-path.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the contextual commercial enquiry at full size (opens in a new tab)">
+                <img src="assets/images/washbar/commercial-path.png" width="1440" height="825" loading="lazy" alt="Empty enquiry form preselected to Commercial laundry, with a message prompt for business type, weekly load and preferred location." />
+              </a>
+              <figcaption>The commercial action carries its context into the enquiry form. This is front-end behaviour only: submission does not yet deliver a message.</figcaption>
+            </figure>
+            <figure class="case-figure wide-figure">
+              <p class="case-figure-label">Franchise consideration</p>
+              <a class="case-evidence-link" href="assets/images/washbar/franchise.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the franchise pathway at full size (opens in a new tab)">
+                <img src="assets/images/washbar/franchise.png" width="1440" height="630" loading="lazy" alt="Franchise section pairing business and founder context with Franchise enquiry and Read the Wash Bar story actions." />
+              </a>
+              <figcaption>Client-supplied founder and growth context supports a longer-consideration decision, separate from immediate laundry tasks. It is not evidence of franchise sales.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="delivery" class="case-section" aria-labelledby="delivery-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">08 / Delivery</p>
+            <h2 id="delivery-heading">One decision affects more than one screen.</h2>
+            <p>I implemented the responsive experience in HTML, CSS and JavaScript. Store discovery connects homepage cards, individual URLs, opening hours, directions, booking actions and mobile navigation.</p>
+          </div>
+          <div class="case-responsive-pair washbar-responsive-pair">
+            <figure class="case-figure wide-figure">
+              <a class="case-evidence-link" href="assets/images/washbar/store-page.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the North Melbourne store page at full size (opens in a new tab)">
+                <img src="assets/images/washbar/store-page.png" width="1440" height="980" loading="lazy" alt="North Melbourne store page combining address, confirmed hours, telephone contact, payment information and directions beside a store photograph." />
+              </a>
+              <figcaption>A reusable store-page structure joins practical details and next actions. Open/closed status in this capture reflects the capture time, not a fixed promise.</figcaption>
+            </figure>
+            <figure class="case-figure wide-figure case-responsive-mobile">
+              <a class="case-evidence-link" href="assets/images/washbar/staging-mobile.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the mobile staging screen at full size (opens in a new tab)">
+                <img src="assets/images/washbar/staging-mobile.png" width="390" height="844" loading="lazy" alt="Mobile Washbar homepage with store and Wash and Fold actions, customer task tiles and a bottom Services, Locations and Enquiry navigation row." />
+              </a>
+              <figcaption>On mobile, practical actions remain prominent and the bottom task navigation keeps service, store and enquiry paths available.</figcaption>
+            </figure>
+          </div>
+          <div class="washbar-delivery-notes">
+            <article><h3>Browser behaviour changed the implementation.</h3><p>An early iOS phone-detection issue exposed overly broad location-link styling. I added explicit directions-link selectors and adjusted telephone detection. Static layouts had not revealed that browser behaviour.</p></article>
+            <article><h3>Missing data is a design constraint.</h3><p>East Windsor contact and hours are still unconfirmed in the project record. I did not reuse Melbourne details for the US store. Native links, labelled controls, visible focus and reduced-motion handling are specific implementation choices, not a claim of WCAG compliance.</p></article>
+            <article><h3>Interface completion is not delivery completion.</h3><p>The staging enquiry form validates and prepares details but has no delivery endpoint. It reports &ldquo;Details ready&rdquo;, not successful sending. Connecting and testing delivery is a production prerequisite.</p></article>
+          </div>
+        </section>
+
+        <section id="outcome" class="case-section" aria-labelledby="outcome-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">09 / Outcome</p>
+            <h2 id="outcome-heading">Built and client-reviewed. Impact still to validate.</h2>
+          </div>
+          <div class="washbar-split washbar-outcome">
+            <div><h3>Completed</h3><p>Research and audit, audience/business framing, IA, multiple design iterations, responsive UI, front-end implementation, client review and a live staging build.</p></div>
+            <div><h3>Not yet validated</h3><p>Production conversion, revenue, walk-in uplift, Wash &amp; Fold uptake, commercial or franchise enquiry impact, and post-launch usability.</p></div>
+          </div>
+          <a class="case-source-link case-external-link washbar-staging-link" href="https://wash-bar.com.au/" target="_blank" rel="noopener noreferrer" aria-label="View live staging build (opens in a new tab)">View live staging build</a>
+          <div class="washbar-measurement">
+            <h3>What I would measure next</h3>
+            <dl class="washbar-evidence-chain">
+              <div><dt>Store discovery</dt><dd>Store-selection and directions actions, supported by task tests asking people to find a suitable location.</dd></div>
+              <div><dt>Wash &amp; Fold</dt><dd>Store-selection/call actions and whether people understand booking, payment and collection expectations.</dd></div>
+              <div><dt>Business enquiries</dt><dd>After delivery is connected: completed enquiries, commercial fit and franchise interest, not merely form-button clicks.</dd></div>
+            </dl>
+            <p class="case-evidence-note">Future validation, not results. Establish a baseline and test representative consumer and commercial tasks; use mobile task completion as a guardrail. Generic time on site would not answer these questions.</p>
+          </div>
+        </section>
+
+        <section id="reflection" class="case-section" aria-labelledby="reflection-heading">
+          <div class="case-section-heading">
+            <p class="case-chapter">10 / Reflection</p>
+            <h2 id="reflection-heading">What I would carry into the next project.</h2>
+          </div>
+          <div class="case-reflections">
+            <article><h3>Reframe before polishing.</h3><p>A visual refresh was the starting brief, not the complete problem. Client context made task priority and audience separation the more important design work.</p></article>
+            <article><h3>Challenge the promise behind the label.</h3><p>The early payment card and broad turnaround message showed why polished copy still needs an operationally accurate destination and expectation.</p></article>
+            <article><h3>Test the pathways earlier.</h3><p>I would test store discovery, service understanding and commercial contact with representative people before production launch, then compare those tasks with production behaviour.</p></article>
+          </div>
+        </section>
+
+        <nav class="case-section next-project-section" aria-label="Project navigation">
+          <a class="next-project-card" href="progressive-labs.html">
+            <span>Next case study</span>
+            <strong>Progressive Labs Website Redesign</strong>
+          </a>
+          <a class="back-link" href="index.html#work">&larr; All Projects</a>
+        </nav>
+      </div>
+
+    </main>
+
+    <div class="site-footer">
+      <footer class="footer">
+        <div class="footer-profile">
+          <a class="footer-name" href="index.html#hero"><span>Aashish Rai</span></a>
+          <p>Product designer crafting clean &amp; modern designs</p>
+          <a href="mailto:aashishrai02@gmail.com">aashishrai02@gmail.com</a>
+        </div>
+        <div class="footer-links">
+          <a href="index.html#work">Portfolio</a>
+          <a href="about.html">About</a>
+          <a href="mailto:aashishrai02@gmail.com">Contact me</a>
+        </div>
+        <div class="footer-links">
+          <a href="https://linkedin.com/in/raiaashish101" target="_blank" rel="noopener noreferrer" aria-label="Aashish Rai on LinkedIn (opens in a new tab)">LinkedIn</a>
+          <a href="assets/Aashish-Rai-Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">Resume</a>
+        </div>
+      </footer>
+      <p class="footer-wordmark" aria-hidden="true"><span>AASHISH RAI</span></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
