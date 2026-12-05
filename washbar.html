@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Washbar Website Redesign: Design Decisions and Delivery | Aashish Rai</title>
-    <meta name="description" content="Aashish Rai's client-reviewed Washbar redesign: customer tasks, multi-location discovery, business pathways and responsive HTML/CSS/JS delivery. Live in staging; impact not yet validated." />
+    <meta name="description" content="Aashish Rai's client-reviewed Washbar redesign: customer tasks, multi-location discovery, business pathways and responsive HTML/CSS/JS delivery. Live on the client website. Post-launch impact has not been validated." />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" href="data:," />
   </head>
@@ -33,8 +33,8 @@
           <p class="case-kicker">Client website redesign &middot; Product Design + Front-end</p>
           <h1 id="page-title">Washbar Laundromat Website Redesign</h1>
           <p class="case-lede">One brand. Different customer needs. A clearer path for each.</p>
-          <p class="washbar-status">Client-reviewed website redesign &middot; Live staging build</p>
-          <a class="case-source-link case-external-link washbar-staging-link" href="https://wash-bar.com.au/" target="_blank" rel="noopener noreferrer" aria-label="View live staging build (opens in a new tab)">View live staging build</a>
+          <p class="washbar-status">Client-reviewed website redesign &middot; Live on client website</p>
+          <a class="case-source-link case-external-link washbar-staging-link" href="https://wash-bar.com.au/" target="_blank" rel="noopener noreferrer" aria-label="View live Wash Bar website (opens in a new tab)">View live Wash Bar website</a>
         </div>
       </header>
 
@@ -63,7 +63,7 @@
           <dl class="case-meta-row washbar-meta">
             <div><dt>Role</dt><dd>Product Designer + Front-end</dd></div>
             <div><dt>Team</dt><dd>Designer/developer working directly with the client</dd></div>
-            <div><dt>Delivery</dt><dd>Responsive HTML, CSS and JavaScript website; Netlify staging</dd></div>
+            <div><dt>Delivery</dt><dd>Responsive HTML, CSS and JavaScript website, live on the client domain</dd></div>
           </dl>
           <div class="washbar-split washbar-ownership">
             <div>
@@ -76,12 +76,12 @@
             </div>
           </div>
           <figure class="case-figure wide-figure washbar-opening-visual">
-            <a class="case-evidence-link" href="assets/images/washbar/staging-desktop.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the current desktop staging screen at full size (opens in a new tab)">
-              <img src="assets/images/washbar/staging-desktop.png" width="1440" height="980" alt="Current Washbar homepage with store discovery and phone-booked Wash and Fold as its opening actions, followed by customer task links." />
+            <a class="case-evidence-link" href="assets/images/washbar/staging-desktop.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the October desktop staging screen at full size (opens in a new tab)">
+              <img src="assets/images/washbar/staging-desktop.png" width="1440" height="980" alt="Washbar staging homepage with store discovery and phone-booked Wash and Fold as its opening actions, followed by customer task links." />
             </a>
-            <figcaption>Current staging, captured 8 October 2026. Store discovery and Wash &amp; Fold lead the opening hierarchy. The business-proof badge is client-provided context, not a result of this redesign.</figcaption>
+            <figcaption>Staging capture from 8 October 2026. Store discovery and Wash &amp; Fold lead the opening hierarchy. The business-proof badge is client-provided context, not a result of this redesign.</figcaption>
           </figure>
-          <p class="case-evidence-note">Delivered to staging, not launched on the production domain. Client review is confirmed; business impact and post-launch usability are not yet validated.</p>
+          <p class="case-evidence-note">The redesigned site is live on the client domain. Business impact and post-launch usability have not been validated.</p>
         </section>
 
         <section id="challenge" class="case-section" aria-labelledby="challenge-heading">
@@ -260,7 +260,7 @@
               <a class="case-evidence-link" href="assets/images/washbar/commercial-path.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the contextual commercial enquiry at full size (opens in a new tab)">
                 <img src="assets/images/washbar/commercial-path.png" width="1440" height="825" loading="lazy" alt="Empty enquiry form preselected to Commercial laundry, with a message prompt for business type, weekly load and preferred location." />
               </a>
-              <figcaption>The commercial action carries its context into the enquiry form. This is front-end behaviour only: submission does not yet deliver a message.</figcaption>
+              <figcaption>In the October staging build, the commercial action preselected the enquiry type and displayed relevant prompts. This version did not send messages.</figcaption>
             </figure>
             <figure class="case-figure wide-figure">
               <p class="case-figure-label">Franchise consideration</p>
@@ -289,32 +289,32 @@
               <a class="case-evidence-link" href="assets/images/washbar/staging-mobile.png" target="_blank" rel="noopener noreferrer" aria-label="Inspect the mobile staging screen at full size (opens in a new tab)">
                 <img src="assets/images/washbar/staging-mobile.png" width="390" height="844" loading="lazy" alt="Mobile Washbar homepage with store and Wash and Fold actions, customer task tiles and a bottom Services, Locations and Enquiry navigation row." />
               </a>
-              <figcaption>On mobile, practical actions remain prominent and the bottom task navigation keeps service, store and enquiry paths available.</figcaption>
+              <figcaption>In the October staging capture, practical actions remain prominent on mobile and the bottom navigation keeps service, store and enquiry paths available.</figcaption>
             </figure>
           </div>
           <div class="washbar-delivery-notes">
             <article><h3>Browser behaviour changed the implementation.</h3><p>An early iOS phone-detection issue exposed overly broad location-link styling. I added explicit directions-link selectors and adjusted telephone detection. Static layouts had not revealed that browser behaviour.</p></article>
             <article><h3>Missing data is a design constraint.</h3><p>East Windsor contact and hours are still unconfirmed in the project record. I did not reuse Melbourne details for the US store. Native links, labelled controls, visible focus and reduced-motion handling are specific implementation choices, not a claim of WCAG compliance.</p></article>
-            <article><h3>Interface completion is not delivery completion.</h3><p>The staging enquiry form validates and prepares details but has no delivery endpoint. It reports &ldquo;Details ready&rdquo;, not successful sending. Connecting and testing delivery is a production prerequisite.</p></article>
+            <article><h3>Enquiry delivery needs a separate check.</h3><p>The October staging form validated and prepared details without sending them. Its &ldquo;Details ready&rdquo; message reflected that state. Production enquiry delivery has not been verified for this case study.</p></article>
           </div>
         </section>
 
         <section id="outcome" class="case-section" aria-labelledby="outcome-heading">
           <div class="case-section-heading">
             <p class="case-chapter">09 / Outcome</p>
-            <h2 id="outcome-heading">Built and client-reviewed. Impact still to validate.</h2>
+            <h2 id="outcome-heading">Live on the client website. Impact still to validate.</h2>
           </div>
           <div class="washbar-split washbar-outcome">
-            <div><h3>Completed</h3><p>Research and audit, audience/business framing, IA, multiple design iterations, responsive UI, front-end implementation, client review and a live staging build.</p></div>
+            <div><h3>Completed</h3><p>Research and audit, audience/business framing, IA, multiple design iterations, responsive UI, front-end implementation and client review.</p></div>
             <div><h3>Not yet validated</h3><p>Production conversion, revenue, walk-in uplift, Wash &amp; Fold uptake, commercial or franchise enquiry impact, and post-launch usability.</p></div>
           </div>
-          <a class="case-source-link case-external-link washbar-staging-link" href="https://wash-bar.com.au/" target="_blank" rel="noopener noreferrer" aria-label="View live staging build (opens in a new tab)">View live staging build</a>
+          <a class="case-source-link case-external-link washbar-staging-link" href="https://wash-bar.com.au/" target="_blank" rel="noopener noreferrer" aria-label="View live Wash Bar website (opens in a new tab)">View live Wash Bar website</a>
           <div class="washbar-measurement">
             <h3>What I would measure next</h3>
             <dl class="washbar-evidence-chain">
               <div><dt>Store discovery</dt><dd>Store-selection and directions actions, supported by task tests asking people to find a suitable location.</dd></div>
               <div><dt>Wash &amp; Fold</dt><dd>Store-selection/call actions and whether people understand booking, payment and collection expectations.</dd></div>
-              <div><dt>Business enquiries</dt><dd>After delivery is connected: completed enquiries, commercial fit and franchise interest, not merely form-button clicks.</dd></div>
+              <div><dt>Business enquiries</dt><dd>Once delivery is verified, track completed enquiries, commercial fit and franchise interest.</dd></div>
             </dl>
             <p class="case-evidence-note">Future validation, not results. Establish a baseline and test representative consumer and commercial tasks; use mobile task completion as a guardrail. Generic time on site would not answer these questions.</p>
           </div>
